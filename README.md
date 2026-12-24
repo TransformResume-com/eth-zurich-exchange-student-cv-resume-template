@@ -10,6 +10,14 @@
 
 A one-page CV for exchange students applying to Swiss and European universities. Shows the university logo, a personal details table with date of birth and nationality, and dated sections for education, work, voluntary experience, languages and skills.
 
+## Who this is for
+
+Students and graduates of ETH Zurich Exchange Student writing a resume or CV for internships, placements and jobs.
+
+## Keywords
+
+ETH Zurich Exchange Student resume template, ETH Zurich Exchange Student resume, ETH Zurich Exchange Student CV, A4 resume template, one page resume, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
